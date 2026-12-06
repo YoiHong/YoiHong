@@ -6,6 +6,6 @@ Gold medal at the China Mathematical Olympiad (2023) and national training team 
 
 - 🔭 **Working on**: [Rearrangement-Bruhat](https://github.com/YoiHong/Rearrangement-Bruhat) — an 11-episode Chinese video series on the Bruhat refinement of the rearrangement inequality, with LaTeX notes, Manim animations and a TTS pipeline.
 - 🌱 **Learning**: how to read a proof and then explain it. Lately that includes proofs written by AI models, and working out which of their steps actually hold.
-- 🧮 **Also**: proof verification for LLM math evaluation, writing mock olympiad problems, formalizing statements in Lean 4.
+- 🧮 **Also**: proof verification for LLM math evaluation, [Mock Olympiad Problems](https://github.com/YoiHong/MO-League-Mock), formalizing statements in Lean 4.
 - 💬 **Ask me about**: Algebraic Combinatorics, what to make in the next video, or how to make a competition problem harder.
 - 📫 **Reach me**: 2500010805@stu.pku.edu.cn · [Zhihu](https://www.zhihu.com/people/rick-74-48)
